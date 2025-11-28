@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Document</title>
+</head>
+<body>
+<h2>JavaScript Prompt</h2>
+  <button type="button" oneclick="myFunction()">click to enter radius</button>
+  <p id="demo"></p>
+  <script>
+    function myFunction() {
+      let r =parseFloat(prompt("Please enter radius of circle:"));
+      let a=Math.PI*r*r;
+      text=a.toString();
+      document.getElementById("demo").innerHTML =
+      text;
+    }
+  </script>
+</body>
+</html>
+

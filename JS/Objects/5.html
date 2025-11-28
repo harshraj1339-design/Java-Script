@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Access Object Properties in JavaScript</title>
+</head>
+<body>
+<h2>Accessing Object Properties</h2>
+<p id="dot"></p>
+<p id="bracketString"></p>
+<p id="bracketVariable"></p>
+<script>
+const car = {
+make: "Toyota",
+model: "Corolla",
+year: 2021
+};
+document.getElementById("dot").innerHTML = car.make;
+document.getElementById("bracketString").innerHTML = car["year"];
+let key = "model";
+document.getElementById("bracketVariable").innerHTML = car[key];
+</script>
+</body>
+</html>

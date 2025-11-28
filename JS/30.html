@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>do...while Font Size Example</title>
+</head>
+<body>
+<p id="text">Growing Text!</p>
+<button onclick="growText()">Start
+Growing</button>
+<script>
+function growText() {
+let size = 20; // starting font size in px
+const text = document.getElementById("text");
+function growNext() {
+do {
+text.style.fontSize = size + "px";
+size += 10; // increase by 10px each time
+} while (false); // run once per call
+if (size <= 80) {
+setTimeout(growNext, 500); // grow every 0.5
+second
+} else {
+text.innerHTML = "Done Growing!";
+}
+}
+growNext();
+}
+</script>
+</body>
+</html>

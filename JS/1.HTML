@@ -1,0 +1,24 @@
+ <!DOCTYPE html>
+ <html>
+ <head>
+ <script>
+ function myFunction() {
+   document.getElementById("demo").innerHTML = "Paragraph changed.";
+ }
+
+ function function2() {
+   document.getElementById("heading").innerHTML = "changed.";
+ }
+ </script>
+ </head>
+ <body>
+ <h2 id="heading">Demo JavaScript in Head</h2>
+ <p id="demo">A Paragraph.</p>
+ <button type="button" onclick="myFunction()">Try it for paragraph</button><br>
+ <button type="button" onclick="function2()">change</button>
+ </body>
+ </html>
+<!-- two ways for finding errors
+1. Check the console for error messages by open with live server then press f12 to open developer tools and go to console tab.
+2. nodejs automatically checks for syntax errors when you run a script. If there is a syntax error, the script will not run, and an error message will be displayed in the console. 
+-->
