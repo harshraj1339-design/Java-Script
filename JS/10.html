@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1>JavaScript if</h1>
-<p>Display "Good day!" if the hour is less than 18:00:</p>
-<p id="demo">Good Evening!</p>
+<input type="text" id="nameInput" placeholder="Click inside this box">
+<p id="output"></p>
 <script>
-if (new Date().getHours() < 18) {
-document.getElementById("demo").innerHTML = "Good day!";
-}
+document.getElementById("nameInput").addEventListener("focus", function() {
+document.getElementById("output").innerText = "Input is focused now!";
+});
 </script>
 </body>
 </html>

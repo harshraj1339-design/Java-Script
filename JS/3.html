@@ -1,19 +1,15 @@
 <!DOCTYPE html>
 <html>
-<button type="button" onclick="myFunction()">Try it</button>
-
 <body>
-  <h2>Demo External JavaScript</h2>
-  <p id="demo">A Paragraph.</p>
-  <p>This example links to "3.js".</p>
-  <p>(myFunction is stored in "3.js")</p>
-  <script src="3.js"></script>
+<p>When you reset the form, a function is triggered.</p>
+<form onreset="resetFunction()">
+Enter name: <input type="text">
+<input type="reset" value="Reset">
+</form>
+<script>
+function resetFunction() {
+alert("Form has been reset!");
+}
+</script>
 </body>
-
 </html>
-
-<!--alumni portal of any university
- my portfolio technical or non technical  
- a website for any chaos 
- event planning website
- -->

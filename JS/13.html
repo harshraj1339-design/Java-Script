@@ -1,16 +1,59 @@
 <!DOCTYPE html>
 <html>
+
 <body>
-<h1>JavaScript Nested if</h1>
-<p id="demo"></p>
-<script>
-let age = 15;
-let country = "USA";
-let text = "You can Not drive!";
-if (country == "USA" && age >= 16) {
-text = "You can drive!";
-}
-document.getElementById("demo").innerHTML = text;
-</script>
+  <h2>Mouse Events Demo (Click-based Events)</h2>
+  <!-- CLICK -->
+  <p><b>onclick Event:</b></p>
+  <div onclick="clickEvent()" 
+    style="width:180px;height:40px;background:skyblue;padding:10px;border:1px solid #000;">
+    Click inside this box
+  </div>
+  <p id="clickOut"></p>
+  <!-- DOUBLE CLICK -->
+  <p><b>ondblclick Event:</b></p>
+  <div ondblclick="dblEvent()"
+  style="width:180px;height:40px;background:yellow;padding:10px;border:1px solid #000;">
+  Double-click inside this box
+  </div>
+  <p id="dblOut"></p>
+  <!-- MOUSE DOWN -->
+  <p><b>onmousedown Event:</b></p>
+  <div onmousedown="downEvent()"
+    style="width:180px;height:40px;background:green;padding:10px;border:1px solid #000;">
+    Press mouse button here
+  </div>
+  <p id="downOut"></p>
+  <!-- MOUSE UP -->
+  <p><b>onmouseup Event:</b></p>
+  <div onmouseup="upEvent()"style="width:180px;height:40px;background:blue;padding:10px;border:1px solid #000;">
+  Release mouse button here
+  </div>
+  <p id="upOut"></p>
+  <!-- RIGHT CLICK -->
+  <p><b>oncontextmenu Event (Right-click):</b></p>
+  <div oncontextmenu="rightClickEvent(); return false;"
+    style="width:180px;height:40px;background:grey;padding:10px;border:1px solid #000;">
+    Right-click inside this box
+  </div>
+  <p id="rightOut"></p>
+  <script>
+    function clickEvent() {
+      document.getElementById("clickOut").innerHTML = "onclick event fired!";
+    }
+    function dblEvent() {
+      document.getElementById("dblOut").innerHTML = "ondblclick event fired!";
+    }
+    function downEvent() {
+      document.getElementById("downOut").innerHTML = "onmousedown event fired!";
+    }
+    function upEvent() {
+      document.getElementById("upOut").innerHTML = "onmouseup event fired!";
+    }
+    function rightClickEvent() {
+      document.getElementById("rightOut").innerHTML = "oncontextmenu event fired!";
+    }
+  </script>
 </body>
+
 </html>

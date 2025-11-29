@@ -1,18 +1,42 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1>JavaScript if .. else</h1>
-<p>A time-based greeting:</p>
-<p id="demo"></p>
+<h2>Difference Between mouseover, mousemove, and mouseenter</h2>
+<!-- mouseover -->
+<p><b>mouseover count:</b> <span id="overCount">0</span></p>
+<div onmouseover="overEvent()" 
+style="width:220px;height:50px;background:orange;border:1px solid #000;margin-bottom:20px;">
+Move MOUSE INTO this box
+</div>
+<!-- mousemove -->
+<p><b>mousemove count:</b> <span id="moveCount">0</span></p>
+<div onmousemove="moveEvent()" 
+style="width:220px;height:50px;background:cyan;border:1px solid #000;margin-bottom:20px;">
+Move mouse INSIDE this box
+</div>
+
+<!-- mouseenter -->
+<p><b>mouseenter count:</b> <span id="enterCount">0</span></p>
+<div onmouseenter="enterEvent()" 
+style="width:220px;height:50px;background:purple;border:1px solid #000;margin-bottom:20px;">
+Mouse ENTERS this box
+</div>
 <script>
-const hour = new Date().getHours();
-let greeting;
-if (hour < 18) {
-greeting = "Good day";
-} else {
-greeting = "Good evening";
+let overCount = 0;
+let moveCount = 0;
+let enterCount = 0;
+function overEvent() {
+ overCount++;
+ document.getElementById("overCount").innerHTML = overCount;
 }
-document.getElementById("demo").innerHTML = greeting;
+function moveEvent() {
+ moveCount++;
+ document.getElementById("moveCount").innerHTML = moveCount;
+}
+function enterEvent() {
+ enterCount++;
+ document.getElementById("enterCount").innerHTML = enterCount;
+}
 </script>
 </body>
 </html>

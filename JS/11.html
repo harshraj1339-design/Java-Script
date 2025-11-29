@@ -1,15 +1,30 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1>JavaScript if</h1>
-<p id="demo"></p>
+<h3>Keyboard Events Using Separate Textboxes</h3>
+<p>Try typing in each textbox to see its event:</p>
+<!-- keydown -->
+<p><b>Keydown Textbox:</b></p>
+<input type="text" onkeydown="downEvent()">
+<p id="downOutput"></p>
+<!-- keypress -->
+<p><b>Keypress Textbox:</b></p>
+<input type="text" onkeypress="pressEvent()">
+<p id="pressOutput"></p>
+<!-- keyup -->
+<p><b>Keyup Textbox:</b></p>
+<input type="text" onkeyup="upEvent()">
+<p id="upOutput"></p>
 <script>
-let age = 18;
-let text = "You cannot drive!";
-if (age >= 18) {
-text = "You can drive!";
+function downEvent() {
+ document.getElementById("downOutput").innerHTML = "keydown event triggered";
 }
-document.getElementById("demo").innerHTML = text;
+function pressEvent() {
+ document.getElementById("pressOutput").innerHTML = "keypress event triggered";
+}
+function upEvent() {
+ document.getElementById("upOutput").innerHTML = "keyup event triggered";
+}
 </script>
 </body>
 </html>

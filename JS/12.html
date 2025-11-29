@@ -1,18 +1,45 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1>JavaScript Nested if</h1>
-<p id="demo"></p>
+<h2>Mouse Events</h2>
+<p><b>mouseover count:</b> <span id="overCount">0</span></p>
+<p><b>mouseout count:</b> <span id="outCount">0</span></p>
+<p><b>mouseenter count:</b> <span id="enterCount">0</span></p>
+<p><b>mouseleave count:</b> <span id="leaveCount">0</span></p>
+<!-- OUTER BOX -->
+<div id="outer" 
+style="width:250px;height:150px;background:grey;padding:10px;"
+onmouseover="overEvent()" 
+onmouseout="outEvent()"
+onmouseenter="enterEvent()"
+onmouseleave="leaveEvent()">
+ Outer Box 
+ <!-- INNER BOX -->
+ <div id="inner" style="width:150px;height:60px;background:lightgreen;margin-top:20px;">
+ Inner Box
+ </div>
+</div>
 <script>
-let age = 15;
-let country = "USA";
-let text = "You can Not drive!";
-if (country == "USA") {
-if (age >= 16) {
-text = "You can drive!";
+let overCount = 0;
+let outCount = 0;
+let enterCount = 0;
+let leaveCount = 0;
+function overEvent() {
+overCount++;
+document.getElementById("overCount").innerHTML = overCount;
 }
+function outEvent() {
+outCount++;
+document.getElementById("outCount").innerHTML = outCount;
 }
-document.getElementById("demo").innerHTML = text;
+function enterEvent() {
+enterCount++;
+document.getElementById("enterCount").innerHTML = enterCount;
+}
+function leaveEvent() {
+leaveCount++;
+document.getElementById("leaveCount").innerHTML = leaveCount;
+}
 </script>
 </body>
 </html>

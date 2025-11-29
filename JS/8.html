@@ -1,13 +1,23 @@
 <!DOCTYPE html>
- <html>
- <body>
- <h1>JavaScript String Comparison</h1>
- <p id="demo"></p>
- <script>
- let text1 = "AB";
- let text2 = "Ab";
- let result = text1<text2;
- document.getElementById("demo").innerHTML = "Is text1 less than text2? " + result;
- </script>
- </body>
- </html>
+<html lang="en">
+<head>
+ 
+  <title>Document</title>
+</head>
+<body>
+  <p>
+Type something and click outside the text box to see the onchange event.
+
+  </p>
+  <input type="text" id="mytext" value="Default" onchange="textChanged()">
+  <p id="result"></p>
+  <script>
+    function textChanged() {
+      const value=document.getElementById("mytext").value;
+      document.getElementById("result").innerHTML="you changed the text to:"+ value;
+
+    }
+  </script>
+  
+</body>
+</html>

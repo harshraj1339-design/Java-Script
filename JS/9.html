@@ -1,26 +1,15 @@
 <!DOCTYPE html>
- <html>
- <body>
- <h1>JavaScript Comparison</h1>
- <h2>The == Operator</h2>
- <p>Assign 5 to x, and display the value of the comparison (x == 5):</p>
- <p id="demo"></p>
- <script>
- let x = 5;
- document.getElementById("demo").innerHTML = (x == "5");
- </script>
- </body>
- </html>
-
- <!--  Note: When we compare string and number, string will be converted 
-to number and then comparison will be done
- -->
-
- <!-- The typeof operator is used to find the data type of a value or variable.
-console.log(typeof "Hello"); // "string"
-console.log(typeof 42); // "number"
-console.log(typeof true); // "boolean"
-console.log(typeof undefined); // "undefined"
-console.log(typeof null); // "object"
-console.log(typeof Symbol("id")); // "symbol"
-console.log(typeof 10n); // "bigint"-->
+<html>
+<body>
+<p>When the input is invalid, a function alerts a message.</p>
+<form>
+<input type="number" min="18"  oninvalid="invalidFunction()">
+<input type="submit" value="Submit">
+</form>
+<script>
+function invalidFunction() {
+alert("Invalid input!");
+}
+</script>
+</body>
+</html>
